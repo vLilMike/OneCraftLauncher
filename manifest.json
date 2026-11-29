@@ -26,7 +26,7 @@
                      "name":  "RP Essentials",
                      "file":  "rpessentials-2.6.1.jar",
                      "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/rpessentials-2.6.1.jar",
-                     "sha1":  "cb8f84bd30008c59002525c57bf046cc9eb40570"
+                     "sha1":  "c04e9308bb8bd07e2015904adbead49465ead951"
                  },
                  {
                      "id":  "geckolib",
@@ -51,6 +51,13 @@
                  }
              ],
     "news":  [
+                 {
+                     "title":  "One Craft 1.1.1",
+                     "date":  "2026-11-29",
+                     "lines":  [
+                                   "Server Haki and Gear Third locks reach every player"
+                               ]
+                 },
                  {
                      "title":  "One Craft 1.1.1",
                      "date":  "2026-11-29",
