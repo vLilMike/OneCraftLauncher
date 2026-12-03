@@ -17,16 +17,16 @@
                  {
                      "id":  "onecraft",
                      "name":  "One Craft",
-                     "file":  "onecraft-1.1.1-20261126-1127.jar",
-                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.1.1-20261126-1127.jar",
-                     "sha1":  "ffbcbc0cd43fcf9e007e13da117f48376060487c"
+                     "file":  "onecraft-1.1.1-20261203-1640.jar",
+                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.1.1-20261203-1640.jar",
+                     "sha1":  "7e60ea2fa482262a7850f20a7591a9494b42c779"
                  },
                  {
                      "id":  "rpessentials",
                      "name":  "RP Essentials",
                      "file":  "rpessentials-2.6.1.jar",
                      "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/rpessentials-2.6.1.jar",
-                     "sha1":  "eed1eb5dc705deefea209f7ec6910664dc73b55d"
+                     "sha1":  "4923685d7334eae031fc969da87980097edd0a1f"
                  },
                  {
                      "id":  "geckolib",
@@ -51,6 +51,13 @@
                  }
              ],
     "news":  [
+                 {
+                     "title":  "One Craft 1.1.1",
+                     "date":  "2026-12-03",
+                     "lines":  [
+                                   "Level cap past 25, third Trait Table slot, Tailor-only mannequin"
+                               ]
+                 },
                  {
                      "title":  "One Craft 1.1.1",
                      "date":  "2026-11-30",
