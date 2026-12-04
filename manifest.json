@@ -1,6 +1,6 @@
 ﻿{
     "name":  "One Craft",
-    "version":  "1.1.1",
+    "version":  "1.2.0",
     "minecraft":  "1.21.1",
     "neoforge":  "21.1.265",
     "tagline":  "Set sail across the Blue Planet",
@@ -17,16 +17,16 @@
                  {
                      "id":  "onecraft",
                      "name":  "One Craft",
-                     "file":  "onecraft-1.1.1-20261203-1802.jar",
-                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.1.1-20261203-1802.jar",
-                     "sha1":  "c6d0699c846ac3d4d81511a9842f66ddf58f893a"
+                     "file":  "onecraft-1.2.0-20261204-1532.jar",
+                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.2.0-20261204-1532.jar",
+                     "sha1":  "674157830e58edcff0694cc1bfbc0885d1d464c2"
                  },
                  {
                      "id":  "rpessentials",
                      "name":  "RP Essentials",
-                     "file":  "rpessentials-2.6.1.jar",
-                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/rpessentials-2.6.1.jar",
-                     "sha1":  "4923685d7334eae031fc969da87980097edd0a1f"
+                     "file":  "rpessentials-2.7.0.jar",
+                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/rpessentials-2.7.0.jar",
+                     "sha1":  "d901a36ab5ec46d340b16b95f68f09ff8e223fbd"
                  },
                  {
                      "id":  "geckolib",
@@ -51,6 +51,13 @@
                  }
              ],
     "news":  [
+                 {
+                     "title":  "One Craft 1.2.0",
+                     "date":  "2026-12-04",
+                     "lines":  [
+                                   "One Craft 1.2.0 and RP Essentials 2.7.0"
+                               ]
+                 },
                  {
                      "title":  "One Craft 1.1.1",
                      "date":  "2026-12-03",
