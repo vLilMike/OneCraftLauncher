@@ -17,9 +17,9 @@
                  {
                      "id":  "onecraft",
                      "name":  "One Craft",
-                     "file":  "onecraft-1.1.1-20261203-1640.jar",
-                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.1.1-20261203-1640.jar",
-                     "sha1":  "7e60ea2fa482262a7850f20a7591a9494b42c779"
+                     "file":  "onecraft-1.1.1-20261203-1802.jar",
+                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.1.1-20261203-1802.jar",
+                     "sha1":  "c6d0699c846ac3d4d81511a9842f66ddf58f893a"
                  },
                  {
                      "id":  "rpessentials",
@@ -51,6 +51,13 @@
                  }
              ],
     "news":  [
+                 {
+                     "title":  "One Craft 1.1.1",
+                     "date":  "2026-12-03",
+                     "lines":  [
+                                   "Phoenix Devil Fruit: a full phoenix made of blue and gold flame, real flight, and three techniques"
+                               ]
+                 },
                  {
                      "title":  "One Craft 1.1.1",
                      "date":  "2026-12-03",
