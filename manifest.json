@@ -17,9 +17,9 @@
                  {
                      "id":  "onecraft",
                      "name":  "One Craft",
-                     "file":  "onecraft-1.2.0-20261204-1551.jar",
-                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.2.0-20261204-1551.jar",
-                     "sha1":  "2dd471727d0718d1c10a5d3089ca485e8e20ead0"
+                     "file":  "onecraft-1.2.0-20261204-1554.jar",
+                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.2.0-20261204-1554.jar",
+                     "sha1":  "57e475f4a713c2eb6ced32ccb9f3cd11acdab4bc"
                  },
                  {
                      "id":  "rpessentials",
@@ -51,6 +51,13 @@
                  }
              ],
     "news":  [
+                 {
+                     "title":  "One Craft 1.2.0",
+                     "date":  "2026-12-04",
+                     "lines":  [
+                                   "Phoenix: slow hover, Shift dive pose for the full phoenix, softer flames with shaderpacks"
+                               ]
+                 },
                  {
                      "title":  "One Craft 1.2.0",
                      "date":  "2026-12-04",
