@@ -17,9 +17,9 @@
                  {
                      "id":  "onecraft",
                      "name":  "One Craft",
-                     "file":  "onecraft-1.2.0-20261204-1532.jar",
-                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.2.0-20261204-1532.jar",
-                     "sha1":  "674157830e58edcff0694cc1bfbc0885d1d464c2"
+                     "file":  "onecraft-1.2.0-20261204-1540.jar",
+                     "url":  "https://raw.githubusercontent.com/vLilMike/OneCraftLauncher/main/mods/onecraft-1.2.0-20261204-1540.jar",
+                     "sha1":  "6a2c7e1b77e912c32389c26d0f74de766da2c0c3"
                  },
                  {
                      "id":  "rpessentials",
@@ -51,6 +51,13 @@
                  }
              ],
     "news":  [
+                 {
+                     "title":  "One Craft 1.2.0",
+                     "date":  "2026-12-04",
+                     "lines":  [
+                                   "Phoenix: smooth wingbeats in hybrid and full form, legs joined to the body by flame, flames now show with shaderpacks on"
+                               ]
+                 },
                  {
                      "title":  "One Craft 1.2.0",
                      "date":  "2026-12-04",
